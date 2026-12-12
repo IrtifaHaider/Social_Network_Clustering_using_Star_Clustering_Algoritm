@@ -30,9 +30,8 @@ Star+ is a modified version of the Star clustering algorithm (Aslam, Pelekhov, R
     └── fig_tradeoff.png               # F1 against time
 ```
 
-The notebook writes the CSV and PNG files next to itself in Colab. Move them into `results/` and `figures/` when you upload. The last cell makes `results_star_plus.zip` for you.
 
-The report is a separate Claude Doc and the paper is a separate Overleaf project, so neither lives in this repository.
+
 
 ## How to run
 
