@@ -1,0 +1,13 @@
+Dataset,Method,told k?,groups found / true groups,real groups found exactly,F1,NMI,ARI
+Karate Club,Star,no,4 / 2,0 of 2,0.742,0.545,0.534
+Karate Club,Star+,no,3 / 2,0 of 2,0.754,0.581,0.59
+Karate Club,K-Means*,YES,2 / 2,0 of 2,0.939,0.837,0.882
+Karate Club,K-Medoids*,YES,2 / 2,0 of 2,0.832,0.649,0.668
+Football,Star,no,18 / 12,0 of 12,0.504,0.698,0.464
+Football,Star+,no,10 / 12,4 of 12,0.824,0.89,0.807
+Football,K-Means*,YES,12 / 12,7 of 12,0.877,0.914,0.867
+Football,K-Medoids*,YES,12 / 12,0 of 12,0.482,0.652,0.435
+Polbooks,Star,no,21 / 3,0 of 3,0.422,0.396,0.281
+Polbooks,Star+,no,5 / 3,0 of 3,0.775,0.56,0.657
+Polbooks,K-Means*,YES,3 / 3,0 of 3,0.525,0.352,0.216
+Polbooks,K-Medoids*,YES,3 / 3,0 of 3,0.716,0.485,0.54
