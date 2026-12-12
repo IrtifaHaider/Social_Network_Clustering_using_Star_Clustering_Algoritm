@@ -14,10 +14,10 @@ Star+ is a modified version of the Star clustering algorithm (Aslam, Pelekhov, R
 ```
 .
 ├── README.md
-├── Star_plus_SUPERVISOR_v5.ipynb      # the notebook: run this
+├── Star_plus.ipynb      # the notebook: run this
 ├── results/
 │   ├── results_three_datasets.csv     # F1, NMI, ARI, Q, time, groups found (all methods, all datasets)
-│   ├── summary_ground_truth.csv       # the short table for the supervisor
+│   ├── summary_ground_truth.csv      
 │   ├── complexity_measured.csv        # measured running time per method and dataset
 │   └── results_star_plus.zip          # all of the above and the figures in one file
 └── figures/
@@ -36,7 +36,7 @@ The report is a separate Claude Doc and the paper is a separate Overleaf project
 
 ## How to run
 
-1. Open `Star_plus_SUPERVISOR_v5.ipynb` in Google Colab (Runtime, Run all).
+1. Open `Star_plus.ipynb` in Google Colab (Runtime, Run all).
 2. It needs `networkx`, `numpy`, `pandas`, `scikit-learn`, `scipy` and `matplotlib`, which Colab already has.
 3. It downloads the three datasets from Mark Newman's network data page into a `data/` folder, so it needs internet. If the download fails, Colab asks you to upload the `.zip` or `.gml` file, which you can get from the same page.
 4. The last cell downloads `results_star_plus.zip` with every table and figure.
