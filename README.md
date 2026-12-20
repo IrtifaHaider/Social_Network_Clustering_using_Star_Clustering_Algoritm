@@ -1,4 +1,4 @@
-# Star+: refining Star clustering for community detection in social networks
+# Star+: Refining Star Clustering for Parameter-Free Community Detection in Social Networks
 
 Star+ builds on the Star clustering algorithm of Aslam, Pelekhov and Rus. It keeps the Star cover as its first phase. A second phase then repairs the small, broken-up clusters that Star leaves on social networks. Star+ needs no preset number of groups *k*, and because it uses no random numbers, it gives the same result every time.
 
