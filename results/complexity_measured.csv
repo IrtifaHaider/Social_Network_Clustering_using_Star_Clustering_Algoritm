@@ -1,4 +1,4 @@
-Dataset,n,m,true k,Star ms,Star+ ms,K-Means* ms,K-Medoids* ms,Star+ rounds,Star+ sweeps,Star+ moves,Star+ merges,K-Means iterations (10 restarts),K-Medoids iterations (10 restarts)
-Karate Club,34,78,2,1.03,1.69,13.04,5.63,2,5,10,0,37,23
-Football,115,613,12,4.1,11.46,44.34,22.67,3,6,38,2,35,19
-Polbooks,105,441,3,2.8,4.34,14.99,14.99,3,6,38,4,71,26
+Dataset,n,m,true k,Star ms,Star+ ms,k-means ms,k-medoids ms,Star+ rounds,Star+ sweeps,Star+ moves,Star+ merges,k-means iterations (10 restarts),k-medoids iterations (10 restarts)
+Karate Club,34,78,2,3.01,1.48,30.99,10.65,2,5,10,0,37,23
+Football,115,613,12,13.55,27.72,124.39,54.01,3,6,38,2,35,19
+Polbooks,105,441,3,5.68,8.92,40.21,64.32,3,6,38,4,71,26
